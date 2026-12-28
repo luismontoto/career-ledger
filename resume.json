@@ -1,0 +1,241 @@
+{
+  "basics": {
+    "name": "Luis Alfonso Montoto García",
+    "label": "AI Engineer · Full-stack TS/Python · TDD & evals for AI systems",
+    "email": "luisirk.montoto@gmail.com",
+    "phone": "+34 660 74 23 87",
+    "url": "https://luismontoto.dev",
+    "summary": "Full-stack developer (React, Node.js, TypeScript) building AI applications with test-gated, human-reviewed agent workflows. Previously 3D animator on international film/TV (Disney, Bwater), where I built Blender pipeline tools in Python. TDD-focused internship at Lean Mind. Fluent English.",
+    "location": {
+      "city": "Sevilla",
+      "countryCode": "ES"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "luismontoto",
+        "url": "https://github.com/luismontoto"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "luis-montoto",
+        "url": "https://linkedin.com/in/luis-montoto"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Lean Mind",
+      "position": "Software Development Intern",
+      "startDate": "2026-03",
+      "endDate": "2026-07",
+      "summary": "Live product with strict TDD; real-time Pomodoro app (Node/Express/Socket.io); remote code review, pair programming, TDD katas.",
+      "highlights": [
+        "Unit tests before implementation; test doubles to isolate business logic",
+        "Server-side timer state synced over WebSockets"
+      ]
+    },
+    {
+      "name": "Bwater",
+      "position": "3D Animator — Kayara & Klinkus",
+      "startDate": "2021",
+      "endDate": "2024",
+      "summary": "3D animation in multicultural team; custom Blender tools/scripts in Python.",
+      "highlights": [
+        "Built pipeline tools to streamline studio workflows"
+      ]
+    },
+    {
+      "name": "Atlantis Animation",
+      "position": "3D Animator — Miraculous Ladybug (Disney)",
+      "startDate": "2020",
+      "endDate": "2021",
+      "summary": "Animated for Disney Channel series in an international multidisciplinary team."
+    },
+    {
+      "name": "Informed Plus (Rotterdam)",
+      "position": "3D Animator & Client Coordinator",
+      "startDate": "2020",
+      "endDate": "2021",
+      "summary": "Client-facing coordinator for healthcare/pharma animation: feedback, timelines, delivery."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ilerna, Sevilla",
+      "area": "Web Development",
+      "studyType": "FP Grado Superior",
+      "startDate": "2024",
+      "endDate": "2026"
+    },
+    {
+      "institution": "Animation Mentor (USA)",
+      "area": "3D Animation",
+      "studyType": "Specialization",
+      "startDate": "2020",
+      "endDate": "2022"
+    },
+    {
+      "institution": "EUSA, Sevilla",
+      "area": "2D/3D Animation & Interactive Environments",
+      "studyType": "FP Grado Superior",
+      "startDate": "2018",
+      "endDate": "2020"
+    }
+  ],
+  "skills": [
+    {
+      "name": "TypeScript",
+      "level": "Advanced",
+      "keywords": [
+        "core"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Advanced",
+      "keywords": [
+        "core"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "level": "Proficient",
+      "keywords": [
+        "core"
+      ]
+    },
+    {
+      "name": "SQL (PostgreSQL/MySQL)",
+      "level": "Proficient",
+      "keywords": [
+        "core"
+      ]
+    },
+    {
+      "name": "TDD / Vitest",
+      "level": "Advanced",
+      "keywords": [
+        "testing"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Working",
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "name": "LLM APIs / structured output",
+      "level": "Learning",
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "name": "RAG / pgvector",
+      "level": "Learning",
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Evals de sistemas IA",
+      "level": "Learning",
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Agentes / MCP",
+      "level": "Working",
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Docker / CI-CD",
+      "level": "Proficient",
+      "keywords": [
+        "tools"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "level": "Proficient",
+      "keywords": [
+        "tools"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "OddSmith",
+      "description": "Expected-value calculator for chained d6 rolls, built with TDD and a public three-agent workflow (least privilege, test-gated verification).",
+      "keywords": [
+        "TypeScript",
+        "React",
+        "Vitest",
+        "TDD",
+        "AI agents"
+      ],
+      "url": "https://oddsmith-seven.vercel.app/",
+      "startDate": "2026"
+    },
+    {
+      "name": "WebEster",
+      "description": "Client website in production for a psychology practice: services, WhatsApp contact, Doctoralia booking, accessibility-focused.",
+      "keywords": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Client project"
+      ],
+      "url": "https://web-ester-tau.vercel.app/",
+      "startDate": "2026"
+    },
+    {
+      "name": "Almuerzos",
+      "description": "Full-stack app for rating lunches: auth and data on Supabase, React + TypeScript frontend.",
+      "keywords": [
+        "React",
+        "Supabase",
+        "TypeScript"
+      ],
+      "url": "https://github.com/luismontoto/almuerzos-app",
+      "startDate": "2026"
+    },
+    {
+      "name": "WH40k Tournament Analyzer",
+      "description": "Ingestion of tournament data (Best Coast Pairing) and statistical meta analysis: win rates by mission, list composition.",
+      "keywords": [
+        "Data analysis",
+        "Statistics",
+        "Web app"
+      ],
+      "startDate": "2026"
+    },
+    {
+      "name": "LuisDev Portfolio",
+      "description": "Personal portfolio site, performance-optimized.",
+      "keywords": [
+        "Astro",
+        "Tailwind CSS",
+        "TypeScript"
+      ],
+      "url": "https://luismontoto.dev",
+      "startDate": "2026"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ]
+}

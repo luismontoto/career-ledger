@@ -1,0 +1,59 @@
+---
+// Career Ledger — componente Astro (fase B).
+// Copia a src/components/ de tu sitio Astro y ajusta los imports a tus datos.
+import goals from '../data/goals.json';
+import steps from '../data/steps.json';
+import achievements from '../data/achievements.json';
+import evidence from '../data/evidence.json';
+import skills from '../data/skills.json';
+
+const evById = Object.fromEntries(evidence.map((e) => [e.id, e]));
+const pct = (gid) => {
+  const gs = steps.filter((s) => s.goal_id === gid);
+  const done = gs.filter((s) => s.status === 'done').length;
+  return gs.length ? Math.round((done / gs.length) * 100) : 0;
+};
+---
+
+<section class="ledger">
+  <h2>Career Ledger</h2>
+
+  <h3>Metas</h3>
+  <ul>
+    {goals.map((g) => (
+      <li>
+        <strong>{g.title}</strong> → {g.target_role}
+        <div class="bar"><div style={`width:${pct(g.id)}%`}></div></div>
+        <span>{pct(g.id)}% · deadline {g.deadline}</span>
+      </li>
+    ))}
+  </ul>
+
+  <h3>Logros con evidencia</h3>
+  <ul>
+    {achievements.map((a) => (
+      <li>
+        <strong>{a.title}</strong> ({a.date})<br />
+        {a.description}
+        {(a.evidence || []).map((id) => evById[id]).filter(Boolean).map((e) => (
+          <span class="ev"> · {e.url ? <a href={e.url}>{e.label}</a> : e.label} <em>({e.verification_level})</em></span>
+        ))}
+      </li>
+    ))}
+  </ul>
+
+  <h3>Skills (actual → objetivo)</h3>
+  <ul class="skills">
+    {skills.map((s) => (
+      <li>{s.name}: <strong>{s.level}/5</strong> → {s.target}/5 <em>({s.category})</em></li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .ledger { max-width: 800px; margin: 0 auto; padding: 1rem; }
+  .bar { background: #eee; height: 8px; border-radius: 4px; overflow: hidden; margin: 4px 0; }
+  .bar div { background: #4f46e5; height: 100%; }
+  .ev { font-size: 0.9em; }
+  .skills { columns: 2; }
+</style>

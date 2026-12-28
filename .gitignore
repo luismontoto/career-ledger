@@ -1,0 +1,17 @@
+# Dependencies / build
+node_modules/
+dist/
+.astro/
+.vercel/
+
+# Env / secrets
+.env
+.env.*
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
