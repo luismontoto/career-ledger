@@ -1,7 +1,7 @@
 # Brag Document — Luis Alfonso Montoto García
 
 > AI Engineer · Full-stack TS/Python · TDD & evals for AI systems
-> Generado desde career-ledger/data · 2026-12-28
+> Generado desde career-ledger/data · 2026-12-29
 
 ## Logros con evidencia
 
@@ -47,6 +47,12 @@ Herramientas y scripts para agilizar workflows de estudio de animación.
 - **Impacto:** Python aplicado + automatización real
 - **Skills:** Python, Blender, Tooling
 
+### invoice-extractor: extracción LLM verificada con TDD (22 tests discriminantes, 3 gates) (2026-12-29)
+Dominio puro en TS + schema Zod + reglas de negocio (los importes deben cuadrar). Cliente LLM intercambiable: fake en tests, OpenAI-compatible en producción. Fallo estructurado con nivel de confianza. Tests/tipos/lint en verde. Repo público.
+- **Impacto:** Primera evidencia pública de TDD/evals aplicados a LLMs; Proyecto 1 del plan
+- **Skills:** TypeScript, TDD, LLM APIs, Evals, Vitest
+- **Evidencia** (self-verified): [Repo invoice-extractor (22 tests discriminantes, 3 gates)](https://github.com/luismontoto/invoice-extractor)
+
 ## Skills (nivel actual → objetivo)
 
 | Skill | Categoría | Nivel | Objetivo |
@@ -67,10 +73,10 @@ Herramientas y scripts para agilizar workflows de estudio de animación.
 ## Metas y progreso
 
 - **Primer empleo por cuenta ajena dev/IA** → Junior Full-stack / AI Engineer (remoto global o España) (0/4 pasos, deadline 2027-03-31)
-- **Dominar AI engineering aplicado** → AI Engineer (0/10 pasos, deadline 2027-03-31)
+- **Dominar AI engineering aplicado** → AI Engineer (1/10 pasos, deadline 2027-03-31)
 
 ## Registro semanal
 
 | Semana | Horas | Aplicaciones | Entrevistas | Notas |
 |---|---|---|---|---|
-| 1 | 0 | 0 | 0 | Arranque: posicionamiento, Lean Mind, publicar artículo, Python, ledger A+B. |
+| 1 | 0 | 0 | 0 | Ledger A+B completo y público (repo career-ledger + página /ledger). Mensaje a Lean Mind enviado. invoice-extractor: esqueleto con 22 tests discriminantes y 3 gates en verde, repo público. |
